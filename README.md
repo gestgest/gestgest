@@ -19,7 +19,7 @@
 
 ### Projects
 - **[StrikeZone VR](https://github.com/StrikeZone-VR/vr_baseball)** — Unity VR 야구 시뮬레이션 · 프레임 단위 리플레이 시스템으로 게임플레이 버그 재현·수정
-- **[RotForest, 언리얼 프로젝트](https://github.com/gestgest/RotForest)** — Unreal C++ 탑다운 로그라이트, 데스크탑·모바일 크로스 플랫폼
+- **[RotForest, 언리얼 프로젝트](https://github.com/gestgest/RotForest_public)** — Unreal C++ 탑다운 로그라이트, 데스크탑·모바일 크로스 플랫폼
 - [CheckCompany](https://github.com/gestgest/CheckCompany) — Unity · Firebase 자기개발 회사 경영 시뮬레이션
 - [OpenGL - MoreCreatures](https://github.com/gestgest/MoreCreatures) — 엔진 없이 구현한 렌더링 게임 (Normal Mapping, Shadow Mapping)
 - [DirectX - MoreCreatures](https://github.com/gestgest/MoreCreatures_DX) — 위 프로젝트의 DirectX 버전
